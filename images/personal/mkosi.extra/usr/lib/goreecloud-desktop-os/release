@@ -1,0 +1,4 @@
+ID=goreecloud-desktop-os
+VERSION=0.1.0-dev.1
+PROFILE=personal
+CHANNEL=development

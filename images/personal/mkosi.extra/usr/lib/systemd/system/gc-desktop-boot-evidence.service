@@ -1,0 +1,13 @@
+[Unit]
+Description=Desktop OS development boot marker (not attestation)
+After=local-fs.target
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/cat /usr/lib/goreecloud-desktop-os/release
+StandardOutput=journal+console
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+[Install]
+WantedBy=multi-user.target
