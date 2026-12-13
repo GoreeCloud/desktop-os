@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+mkosi.output/
+mkosi.cache/
+*.raw
+*.qcow2
